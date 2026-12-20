@@ -88,8 +88,6 @@ As credenciais de acesso e as configurações sensíveis da integração são ma
 
 O arquivo `.env`, as credenciais de acesso e os tokens da API da SODEP não são disponibilizados no repositório público, por conterem informações sensíveis.
 
-Cada desenvolvedor deverá configurar suas próprias credenciais e parâmetros de ambiente.
-
 ## Autoria
 
 Desenvolvido por Aghata Maysa Ortega Soares.
